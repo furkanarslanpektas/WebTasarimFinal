@@ -1,0 +1,163 @@
+/* Google Fontu İmport (Modern Görünüm İçin) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* GENEL AYARLAR */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    transition: background-color 0.4s, color 0.4s;
+}
+
+/* MENÜ (NAVBAR) */
+.nav-container {
+    background: linear-gradient(90deg, #000428, #004e92); /* Denizci mavisi */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    color: white;
+}
+
+.nav-container h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* Linkler */
+.menu-link {
+    text-decoration: none;
+    color: rgba(255,255,255,0.8);
+    margin: 0 8px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.menu-link:hover {
+    color: #ff9f43; /* Hover rengi turuncu */
+}
+
+/* İÇERİK KUTULARI */
+body > div:not(.nav-container) {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* BUTONLAR */
+button {
+    cursor: pointer;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+#themeBtn {
+    background-color: rgba(255,255,255,0.2);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+#themeBtn:hover {
+    background-color: rgba(255,255,255,0.4);
+}
+
+#likeBtn {
+    background-color: #3498db;
+    color: white;
+}
+
+/* RESİM EFEKTLERİ */
+.interactive-img {
+    border-radius: 10px;
+    cursor: zoom-in;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    display: block;
+    max-width: 100%;
+}
+
+.interactive-img:hover {
+    transform: scale(1.02); /* Üzerine gelince hafif oynasın */
+}
+
+/* JavaScript ile Eklenen Zoom Sınıfı */
+.img-zoomed {
+    transform: scale(1.5);
+    z-index: 999;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    border: 5px solid white;
+}
+
+/* GECE MODU (Dark Theme) */
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+body.dark-theme > div:not(.nav-container) {
+    background-color: #2c3e50; /* Koyu gri kartlar */
+    box-shadow: none;
+}
+body.dark-theme .menu-link {
+    color: #bdc3c7;
+}/* --- LİSTE HOVER EFEKTİ (Mouse ile üzerine gelince) --- */
+#dynamicActivities li {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #eee;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Yumuşak geçiş */
+    border-left: 5px solid #004e92;
+    list-style: none; /* Noktaları kaldır */
+}
+
+#dynamicActivities li:hover {
+    background-color: #004e92; /* Arka plan mavi olsun */
+    color: white; /* Yazı beyaz olsun */
+    padding-left: 20px; /* Sağa doğru kayma efekti */
+}
+
+/* --- GECE MODU AYARLARI --- */
+body.dark-theme {
+    background-color: #121212 !important; /* Arka planı siyah yap */
+    color: #ffffff !important; /* Yazıları beyaz yap */
+}
+
+/* Gece modunda kutuların rengi */
+body.dark-theme div {
+    background-color: #1e1e1e !important;
+    color: #ddd !important;
+    border-color: #333 !important;
+}
+
+/* Gece modunda menü linkleri */
+body.dark-theme a {
+    color: #4da6ff !important;
+}/* Detay Kutusu Görünümü */
+.activity-detail {
+    display: none; /* Normalde gizli */
+    background: #ff9f43;
+    color: white;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Üzerine gelince göster */
+#dynamicActivities li:hover .activity-detail {
+    display: block;
+}.img-zoomed {
+    transform: scale(1.5);
+    z-index: 999;
+    cursor: zoom-out;
+    border: 5px solid white;
+    position: relative; /* Bu da önemli */
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>İletişim - PortCity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav-container">
+        <div>
+            <h3>PortCity Kuşadası Marina</h3>
+            <a href="index.html" class="menu-link">ANA SAYFA</a> |
+            <a href="about.html" class="menu-link">HAKKIMIZDA</a> |
+            <a href="services.html" class="menu-link">AKTİVİTELER</a> |
+            <a href="contact.html" class="menu-link">İLETİŞİM</a>
+        </div>
+        <button id="themeBtn">🎨 Tema Değiştir</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h2>İletişim</h2>
+
+        <div style="border:1px solid #ddd; padding:20px; width: 60%; margin-bottom: 20px;">
+            <h3>Bize Yazın</h3>
+            <form id="contactForm">
+                <label>Ad Soyad:</label><br>
+                <input type="text" id="name" placeholder="Adınız"><br>
+                
+                <label>E-posta:</label><br>
+                <input type="email" id="email" placeholder="ornek@mail.com"><br>
+                
+                <label>Mesajınız:</label><br>
+                <textarea id="message" rows="4" placeholder="Mesajınız..."></textarea><br>
+                
+                <button type="submit" style="margin-top:10px; padding:10px 20px;">GÖNDER</button>
+            </form>
+        </div>
+
+        <div>
+            <p><b>Adres:</b> Kuşadası Sahil Yolu Cad. No:1, PortCity, Aydın</p>
+            <p><b>Telefon:</b> +90 536 855 82 29</p>
+            <p>Daha fazla bilgi için <a href="https://tr.wikipedia.org/wiki/Kuşadası" target="_blank">Kuşadası Wikipedia Sayfası</a>nı ziyaret edebilirsiniz.</p>
+
+            <br>
+            <h3>Konumumuz (Harita)</h3>
+            <iframe 
+                width="600" 
+                height="400" 
+                frameborder="0" 
+                scrolling="no" 
+                marginheight="0" 
+                marginwidth="0" 
+                src="https://maps.google.com/maps?q=Kuşadası+Marina&t=&z=15&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <br>
+            <small>Harita Google Maps verileri kullanılarak oluşturulmuştur.</small>
+        </div>
+    </div>
+
+    <hr>
+
+    <div>
+        <p>© 2024 PortCity Kuşadası Projesi - Tüm Hakları Saklıdır.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
